@@ -45,20 +45,20 @@
 5-3 Vandermonde Convolution	Combinatorics
 5-4 Combination with Repitition (H symbol)	Combinatorics
 5-5 Stirling Number of the 2nd Kind	Combinatorics
-6-1 Generating Function	OGF, EGF
-6-2 Exponential Generating Function	OGF, EGF
-6-3 Integer Partitions	OGF, EGF
-7-1 Characteristic Polynomial (Note: 跟線代的特徵多項式等價)	Recurrence
-7-1 Recurrence Relation (Homogeneous, Nonhomogeneous)	Recurrence
-7-1 Solve Recurrence Using Generating Functions	Recurrence
-7-2 Solve Recurrence: 轉換法(1) 分解征服法	Recurrence
-7-2 Solve Recurrence: 轉換法(2) 特殊題型	Recurrence
-7-3 Number of Strings with Even 0s, Consecutive 0s	Recurrence
-7-3 河內塔	Recurrence
-7-3 特定片段所造字串	Recurrence
-7-3 與矩陣有關的題目	Recurrence
-7-4 Catalan Number	Recurrence
-7-4 Fibonacci Series	Recurrence
+6-1 Generating Function	Recurrence, OGF, EGF
+6-2 Exponential Generating Function	Recurrence, OGF, EGF
+6-3 Integer Partitions	Recurrence, OGF, EGF
+7-1 Characteristic Polynomial (Note: 跟線代的特徵多項式等價)	Recurrence, OGF, EGF
+7-1 Recurrence Relation (Homogeneous, Nonhomogeneous)	Recurrence, OGF, EGF
+7-1 Solve Recurrence Using Generating Functions	Recurrence, OGF, EGF
+7-2 Solve Recurrence: 轉換法(1) 分解征服法	Recurrence, OGF, EGF
+7-2 Solve Recurrence: 轉換法(2) 特殊題型	Recurrence, OGF, EGF
+7-3 Number of Strings with Even 0s, Consecutive 0s	Recurrence, OGF, EGF
+7-3 河內塔	Recurrence, OGF, EGF
+7-3 特定片段所造字串	Recurrence, OGF, EGF
+7-3 與矩陣有關的題目	Recurrence, OGF, EGF
+7-4 Catalan Number	Recurrence, OGF, EGF
+7-4 Fibonacci Series	Recurrence, OGF, EGF
 8-0 Grid Graph, Vertex and Edge Counting (網格圖、點邊數)	Graph Theory
 8-1 (Induced/Span) Subgraph, Complement Graph, Incidency Matrix	Graph Theory
 8-2 Degree Sequence	Graph Theory
