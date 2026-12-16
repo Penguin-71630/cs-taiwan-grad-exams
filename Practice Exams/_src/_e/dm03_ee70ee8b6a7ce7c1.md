@@ -1,0 +1,2 @@
+(C) $C(\mathbf{A})=\mathrm{span}\{\mathbf{x}\}$，因 $\mathbf{Ax}=\mathbf{x}(\mathbf{y}^{\mathrm{T}}\mathbf{x})=\mathbf{0}$，故 $C(\mathbf{A})\subset N(\mathbf{A})$；(E) $\|\mathbf{x}\|_2=\|\mathbf{y}\|_2=1$，唯一非零奇異值為 $\sigma_1=\|\mathbf{x}\|_2\|\mathbf{y}\|_2=1$。\
+(A)(B) 錯誤：$\mathbf{A}^2=\mathbf{0}$ 故特徵值全為 $0$ 且不可對角化；(D) 錯誤：最短 least-squares 解必在 row space $\mathrm{span}\{\mathbf{y}\}$ 中，但 $\mathbf{x}+\mathbf{y}\notin\mathrm{span}\{\mathbf{y}\}$。
