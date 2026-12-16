@@ -1,0 +1,341 @@
+{
+ "group": "計系",
+ "chapter": "Scheduling",
+ "topic": "全章",
+ "subject": "作業系統",
+ "unit_key": "5-1 CPU burst, I/O burst, Dispatcher, Dispatch Latency",
+ "sections": [
+  {
+   "topic": "CPU burst, I／O burst, Dispatcher, Dispatch Latency",
+   "unit_key": "5-1 CPU burst, I/O burst, Dispatcher, Dispatch Latency",
+   "ids": [
+    "6638321631",
+    "m_4b67cc865df7fa22",
+    "m_fe1d7deadae1f3f1",
+    "m_26ae82728e3df8ea",
+    "e9fe4a8835",
+    "m_0b5bfcc5a2b0ea08",
+    "m_f11bfc20e738df21",
+    "74bf64581e",
+    "m_336aa4c4c3bc402d"
+   ]
+  },
+  {
+   "topic": "Utilization, Throughput, Turnaround, Waiting, Response",
+   "unit_key": "5-2 Utilization, Throughput, Turnaround, Waiting, Response",
+   "ids": [
+    "27dbdbd0cd",
+    "m_530cefb855b3fe4e",
+    "m_f219359f8e16c816",
+    "2c983cf4ec",
+    "m_26ae82728e3df8ea",
+    "m_096d4dc7956a4a75",
+    "e9fe4a8835",
+    "m_0b5bfcc5a2b0ea08",
+    "6fada7c9c8",
+    "3d7dbc8465",
+    "m_92ce375c58065cc1",
+    "m_89e6b61ede5ee520",
+    "74bf64581e",
+    "m_4f6c45814427df6f"
+   ]
+  },
+  {
+   "topic": "FCFS, SJF, Priority, Round-Robin, Multilevel Queue, MFQ",
+   "unit_key": "5-3 FCFS, SJF, Priority, Round-Robin, Multilevel Queue, MFQ",
+   "ids": [
+    "27dbdbd0cd",
+    "m_530cefb855b3fe4e",
+    "6638321631",
+    "m_f219359f8e16c816",
+    "4ea5c1a5bd",
+    "2c983cf4ec",
+    "m_fe1d7deadae1f3f1",
+    "m_26ae82728e3df8ea",
+    "m_096d4dc7956a4a75",
+    "e9fe4a8835",
+    "m_2757d21e21d18040",
+    "m_0b5bfcc5a2b0ea08",
+    "6fada7c9c8",
+    "3d7dbc8465",
+    "m_5b6e97ba64f4fa2b",
+    "m_92ce375c58065cc1",
+    "m_7c6594724d3be170",
+    "m_89e6b61ede5ee520",
+    "74bf64581e",
+    "m_6e9f1d6b7a161a02",
+    "m_e1a974a1707edeeb",
+    "m_4f6c45814427df6f"
+   ]
+  },
+  {
+   "topic": "Thread Scheduling (PCS, SCS)",
+   "unit_key": "5-4 Thread Scheduling (PCS, SCS)",
+   "ids": [
+    "m_4ab5322ac5bc1735"
+   ]
+  },
+  {
+   "topic": "SMP, Processor Affinity, Load balancing",
+   "unit_key": "5-5 SMP, Processor Affinity, Load balancing",
+   "ids": [
+    "m_40a150886fd0756d",
+    "m_096d4dc7956a4a75",
+    "m_5b6e97ba64f4fa2b",
+    "m_7c6594724d3be170",
+    "m_89e6b61ede5ee520"
+   ]
+  },
+  {
+   "topic": "Soft／Hard Real-Time CPU Scheduling",
+   "unit_key": "5-6 Soft/Hard Real-Time CPU Scheduling",
+   "ids": [
+    "m_2f3be7f9b7bc3583",
+    "m_7c6594724d3be170"
+   ]
+  },
+  {
+   "topic": "OS Examples",
+   "unit_key": "5-7 OS Examples",
+   "ids": [
+    "m_5f60a9997e20d488",
+    "m_2757d21e21d18040",
+    "m_4ab5322ac5bc1735"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "6638321631",
+   "year": 100,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/6638321631.webp"
+  },
+  {
+   "id": "m_4b67cc865df7fa22",
+   "year": 105,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_4b67cc865df7fa22.webp"
+  },
+  {
+   "id": "m_fe1d7deadae1f3f1",
+   "year": 106,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/m_fe1d7deadae1f3f1.webp"
+  },
+  {
+   "id": "m_26ae82728e3df8ea",
+   "year": 100,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q25-Q28",
+   "url": "https://img.ptsfu.org/m_26ae82728e3df8ea.webp"
+  },
+  {
+   "id": "e9fe4a8835",
+   "year": 107,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/e9fe4a8835.webp"
+  },
+  {
+   "id": "m_0b5bfcc5a2b0ea08",
+   "year": 102,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q15",
+   "url": "https://img.ptsfu.org/m_0b5bfcc5a2b0ea08.webp"
+  },
+  {
+   "id": "m_f11bfc20e738df21",
+   "year": 107,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/m_f11bfc20e738df21.webp"
+  },
+  {
+   "id": "74bf64581e",
+   "year": 102,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/74bf64581e.webp"
+  },
+  {
+   "id": "m_336aa4c4c3bc402d",
+   "year": 105,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_336aa4c4c3bc402d.webp"
+  },
+  {
+   "id": "27dbdbd0cd",
+   "year": 101,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/27dbdbd0cd.webp"
+  },
+  {
+   "id": "m_530cefb855b3fe4e",
+   "year": 104,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q21-Q23",
+   "url": "https://img.ptsfu.org/m_530cefb855b3fe4e.webp"
+  },
+  {
+   "id": "m_f219359f8e16c816",
+   "year": 101,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q28-Q32",
+   "url": "https://img.ptsfu.org/m_f219359f8e16c816.webp"
+  },
+  {
+   "id": "2c983cf4ec",
+   "year": 107,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/2c983cf4ec.webp"
+  },
+  {
+   "id": "m_096d4dc7956a4a75",
+   "year": 103,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/m_096d4dc7956a4a75.webp"
+  },
+  {
+   "id": "6fada7c9c8",
+   "year": 105,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/6fada7c9c8.webp"
+  },
+  {
+   "id": "3d7dbc8465",
+   "year": 103,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/3d7dbc8465.webp"
+  },
+  {
+   "id": "m_92ce375c58065cc1",
+   "year": 100,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q21-Q24",
+   "url": "https://img.ptsfu.org/m_92ce375c58065cc1.webp"
+  },
+  {
+   "id": "m_89e6b61ede5ee520",
+   "year": 104,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/m_89e6b61ede5ee520.webp"
+  },
+  {
+   "id": "m_4f6c45814427df6f",
+   "year": 103,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q14-Q16",
+   "url": "https://img.ptsfu.org/m_4f6c45814427df6f.webp"
+  },
+  {
+   "id": "4ea5c1a5bd",
+   "year": 104,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/4ea5c1a5bd.webp"
+  },
+  {
+   "id": "m_2757d21e21d18040",
+   "year": 101,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q19",
+   "url": "https://img.ptsfu.org/m_2757d21e21d18040.webp"
+  },
+  {
+   "id": "m_5b6e97ba64f4fa2b",
+   "year": 100,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/m_5b6e97ba64f4fa2b.webp"
+  },
+  {
+   "id": "m_7c6594724d3be170",
+   "year": 100,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_7c6594724d3be170.webp"
+  },
+  {
+   "id": "m_6e9f1d6b7a161a02",
+   "year": 107,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q14",
+   "url": "https://img.ptsfu.org/m_6e9f1d6b7a161a02.webp"
+  },
+  {
+   "id": "m_e1a974a1707edeeb",
+   "year": 105,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/m_e1a974a1707edeeb.webp"
+  },
+  {
+   "id": "m_4ab5322ac5bc1735",
+   "year": 100,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/m_4ab5322ac5bc1735.webp"
+  },
+  {
+   "id": "m_40a150886fd0756d",
+   "year": 101,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "II-Q4",
+   "url": "https://img.ptsfu.org/m_40a150886fd0756d.webp"
+  },
+  {
+   "id": "m_2f3be7f9b7bc3583",
+   "year": 101,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_2f3be7f9b7bc3583.webp"
+  },
+  {
+   "id": "m_5f60a9997e20d488",
+   "year": 107,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q11",
+   "url": "https://img.ptsfu.org/m_5f60a9997e20d488.webp"
+  }
+ ]
+}

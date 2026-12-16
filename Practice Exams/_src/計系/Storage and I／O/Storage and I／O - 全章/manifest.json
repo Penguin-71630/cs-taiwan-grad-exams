@@ -1,0 +1,379 @@
+{
+ "group": "計系",
+ "chapter": "Storage and I／O",
+ "topic": "全章",
+ "subject": "作業系統、計算機組織",
+ "unit_key": "12-2 Port, Bus, Controller, Polling vs. Interrupt, DMA",
+ "sections": [
+  {
+   "topic": "Port, Bus, Controller, Polling vs. Interrupt, DMA",
+   "unit_key": "12-2 Port, Bus, Controller, Polling vs. Interrupt, DMA",
+   "ids": [
+    "m_435ff648b55718e3",
+    "1120ca16b2",
+    "m_e72c268f683ab1d2",
+    "5917302f96",
+    "m_63ea0e6ff61edfac",
+    "de67dab11b",
+    "d10e62e4ec",
+    "m_b92fcb2e14632544",
+    "a7c37ef1cb",
+    "m_9c6f81df37e58ff9",
+    "1fa8254fd8"
+   ]
+  },
+  {
+   "topic": "Block／Character Devices, (Non)Blocking, Async I／O, Vectored I／O",
+   "unit_key": "12-3 Block/Character Devices, (Non)Blocking, Async I/O, Vectored I/O",
+   "ids": [
+    "m_b792a44d8620fed4",
+    "m_3e3e351d3728fcc9",
+    "m_f3bd225220a33f4f",
+    "m_5b161524e230df15",
+    "m_1b38c82331619f58",
+    "m_a7e27ea1a6cbd571",
+    "m_abef756230f5aafc"
+   ]
+  },
+  {
+   "topic": "I／O Scheduling, Buffering, Caching, Spooling, Device Reservation",
+   "unit_key": "12-4 I/O Scheduling, Buffering, Caching, Spooling, Device Reservation",
+   "ids": [
+    "m_3e3e351d3728fcc9",
+    "m_6baa0168ad607c37",
+    "5917302f96",
+    "m_35d5371a97fa8772",
+    "m_5b161524e230df15"
+   ]
+  },
+  {
+   "topic": "Handling I／O Requests",
+   "unit_key": "12-5 Handling I/O Requests",
+   "ids": [
+    "m_5b161524e230df15",
+    "m_b92fcb2e14632544"
+   ]
+  },
+  {
+   "topic": "Performance",
+   "unit_key": "12-7 Performance",
+   "ids": [
+    "1120ca16b2",
+    "5917302f96",
+    "a7c37ef1cb"
+   ]
+  },
+  {
+   "topic": "Linux Device Model: devfs, sysfs, Device Tree",
+   "unit_key": "12-8 Linux Device Model: devfs, sysfs, Device Tree",
+   "ids": [
+    "m_36c07f076cda1a9b"
+   ]
+  },
+  {
+   "topic": "HDD, SSD",
+   "unit_key": "HDD, SSD",
+   "ids": [
+    "9af8c6d44f",
+    "m_f49249ee25121df7",
+    "deca368cdb",
+    "m_663d13be2b710316",
+    "a2198b823f",
+    "m_1d0c7004007a2987",
+    "m_072182812cd6685b"
+   ]
+  },
+  {
+   "topic": "I／O Communication: Polling, Interrupt, DMA",
+   "unit_key": "I/O Communication: Polling, Interrupt, DMA",
+   "ids": [
+    "m_435ff648b55718e3",
+    "1120ca16b2",
+    "5917302f96",
+    "m_63ea0e6ff61edfac",
+    "de67dab11b",
+    "d10e62e4ec",
+    "a7c37ef1cb",
+    "m_ac727c7feb7798d9",
+    "1fa8254fd8"
+   ]
+  },
+  {
+   "topic": "I／O System Performance and Design",
+   "unit_key": "I/O System Performance and Design",
+   "ids": [
+    "m_f798cc324d9e500f",
+    "fb66063b53",
+    "m_663d13be2b710316",
+    "m_1d0c7004007a2987",
+    "m_072182812cd6685b"
+   ]
+  },
+  {
+   "topic": "Synchronous Bus, Asynchronous Bus, Arbitration, Bandwidth",
+   "unit_key": "Synchronous Bus, Asynchronous Bus, Arbitration, Bandwidth",
+   "ids": [
+    "m_f798cc324d9e500f",
+    "3a18d18414"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "m_435ff648b55718e3",
+   "year": 105,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_435ff648b55718e3.webp"
+  },
+  {
+   "id": "1120ca16b2",
+   "year": 106,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/1120ca16b2.webp"
+  },
+  {
+   "id": "m_e72c268f683ab1d2",
+   "year": 103,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/m_e72c268f683ab1d2.webp"
+  },
+  {
+   "id": "5917302f96",
+   "year": 104,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/5917302f96.webp"
+  },
+  {
+   "id": "m_63ea0e6ff61edfac",
+   "year": 104,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_63ea0e6ff61edfac.webp"
+  },
+  {
+   "id": "de67dab11b",
+   "year": 102,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/de67dab11b.webp"
+  },
+  {
+   "id": "d10e62e4ec",
+   "year": 103,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/d10e62e4ec.webp"
+  },
+  {
+   "id": "m_b92fcb2e14632544",
+   "year": 107,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/m_b92fcb2e14632544.webp"
+  },
+  {
+   "id": "a7c37ef1cb",
+   "year": 103,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/a7c37ef1cb.webp"
+  },
+  {
+   "id": "m_9c6f81df37e58ff9",
+   "year": 103,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_9c6f81df37e58ff9.webp"
+  },
+  {
+   "id": "1fa8254fd8",
+   "year": 107,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/1fa8254fd8.webp"
+  },
+  {
+   "id": "m_b792a44d8620fed4",
+   "year": 101,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_b792a44d8620fed4.webp"
+  },
+  {
+   "id": "m_3e3e351d3728fcc9",
+   "year": 105,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_3e3e351d3728fcc9.webp"
+  },
+  {
+   "id": "m_f3bd225220a33f4f",
+   "year": 104,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_f3bd225220a33f4f.webp"
+  },
+  {
+   "id": "m_5b161524e230df15",
+   "year": 100,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q18",
+   "url": "https://img.ptsfu.org/m_5b161524e230df15.webp"
+  },
+  {
+   "id": "m_1b38c82331619f58",
+   "year": 103,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_1b38c82331619f58.webp"
+  },
+  {
+   "id": "m_a7e27ea1a6cbd571",
+   "year": 105,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_a7e27ea1a6cbd571.webp"
+  },
+  {
+   "id": "m_abef756230f5aafc",
+   "year": 100,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_abef756230f5aafc.webp"
+  },
+  {
+   "id": "m_6baa0168ad607c37",
+   "year": 101,
+   "school": "交大",
+   "paper": "作業系統",
+   "qnum": "Q16",
+   "url": "https://img.ptsfu.org/m_6baa0168ad607c37.webp"
+  },
+  {
+   "id": "m_35d5371a97fa8772",
+   "year": 103,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/m_35d5371a97fa8772.webp"
+  },
+  {
+   "id": "m_36c07f076cda1a9b",
+   "year": 106,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/m_36c07f076cda1a9b.webp"
+  },
+  {
+   "id": "9af8c6d44f",
+   "year": 107,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q11",
+   "url": "https://img.ptsfu.org/9af8c6d44f.webp"
+  },
+  {
+   "id": "m_f49249ee25121df7",
+   "year": 104,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/m_f49249ee25121df7.webp"
+  },
+  {
+   "id": "deca368cdb",
+   "year": 105,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/deca368cdb.webp"
+  },
+  {
+   "id": "m_663d13be2b710316",
+   "year": 101,
+   "school": "交大",
+   "paper": "計算機組織",
+   "qnum": "II-Q4",
+   "url": "https://img.ptsfu.org/m_663d13be2b710316.webp"
+  },
+  {
+   "id": "a2198b823f",
+   "year": 103,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/a2198b823f.webp"
+  },
+  {
+   "id": "m_1d0c7004007a2987",
+   "year": 107,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_1d0c7004007a2987.webp"
+  },
+  {
+   "id": "m_072182812cd6685b",
+   "year": 100,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/m_072182812cd6685b.webp"
+  },
+  {
+   "id": "m_ac727c7feb7798d9",
+   "year": 100,
+   "school": "交大",
+   "paper": "計算機組織",
+   "qnum": "Q11",
+   "url": "https://img.ptsfu.org/m_ac727c7feb7798d9.webp"
+  },
+  {
+   "id": "m_f798cc324d9e500f",
+   "year": 102,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_f798cc324d9e500f.webp"
+  },
+  {
+   "id": "fb66063b53",
+   "year": 100,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/fb66063b53.webp"
+  },
+  {
+   "id": "3a18d18414",
+   "year": 104,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/3a18d18414.webp"
+  }
+ ]
+}

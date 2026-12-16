@@ -4,44 +4,44 @@
 1-7 Master Method	Time Complexity
 1-8 對數數學公式	Time Complexity
 1-9 Guess Method	Time Complexity
-2-1 Ordered List	Basic
-2-2 Array	Basic
-2-3 Polynomial	Basic
-2-4 Sparse Matrix	Basic
-2-5 Upper Triangular Matrix, Lower Triangular Matrix	Basic
-2-7 Band Matrix	Basic
-3-1 Stack	Basic
-3-2 Queue	Basic
-3-3 Prefix, Infix, Postfix	Basic
-4-1~4-2 Linked List	Linked List
-4-3 Linked Stack, Linked Queue	Linked List
-4-4 Circular Linked List	Linked List
-4-5 Doubly Linked List	Linked List
-4-6 Representing Polynomial, Sparse Matrix Using Linked List	Linked List
-4-7 Length(), Concatenate, Reverse	Linked List
-4-8 Equivalence Relations	Linked List
-4-9 Buddy System	Linked List
-4-10 Generalized Linked List	Linked List
-5-1 Tree Definition	Tree (1)
-5-2 Binary Tree	Tree (1)
-5-3 Skewed Binary Tree, Full Binary Tree, Complete Binary Tree	Tree (1)
-5-4 Representations of Binary Tree: Array vs. Linked List	Tree (1)
-5-5 Traversal: Preorder, Inorder, Postorder	Tree (1)
-5-6 Binary Tree: Copy, Check Identical, Sorting	Tree (1)
-5-7 Thread Binary Tree	Tree (1)
-5-8 Normal Tree to Binary Tree	Tree (1)
-5-9 Forest to Binary Tree	Tree (1)
-5-10 Forest Traversal	Tree (1)
-5-11 Representing Sets Using Trees	Tree (1)
-5-12 Binary Tree Uniqueness (using Preorder, Inorder, Postorder trails)	Tree (1)
-5-13 Number of Binary Trees using N vertices	Tree (1)
-5-14 Selection Tree: Winner Tree, Loser Tree	Tree (1)
-6-1 Graph Representations	Graph
-6-2 Graph Traversal: DFS, BFS	Graph
-6-3 Check if Graph is Connected	Graph
-6-4 Spanning Tree, MST	Graph
-6-5 Shortest Path, Transitive Closure	Graph
-6-6 Topological Sort	Graph
+2-1 Ordered List	Basic Data Structures & Linked List
+2-2 Array	Basic Data Structures & Linked List
+2-3 Polynomial	Basic Data Structures & Linked List
+2-4 Sparse Matrix	Basic Data Structures & Linked List
+2-5 Upper Triangular Matrix, Lower Triangular Matrix	Basic Data Structures & Linked List
+2-7 Band Matrix	Basic Data Structures & Linked List
+3-1 Stack	Basic Data Structures & Linked List
+3-2 Queue	Basic Data Structures & Linked List
+3-3 Prefix, Infix, Postfix	Basic Data Structures & Linked List
+4-1~4-2 Linked List	Basic Data Structures & Linked List
+4-3 Linked Stack, Linked Queue	Basic Data Structures & Linked List
+4-4 Circular Linked List	Basic Data Structures & Linked List
+4-5 Doubly Linked List	Basic Data Structures & Linked List
+4-6 Representing Polynomial, Sparse Matrix Using Linked List	Basic Data Structures & Linked List
+4-7 Length(), Concatenate, Reverse	Basic Data Structures & Linked List
+4-8 Equivalence Relations	Basic Data Structures & Linked List
+4-9 Buddy System	Basic Data Structures & Linked List
+4-10 Generalized Linked List	Basic Data Structures & Linked List
+5-1 Tree Definition	Trees
+5-2 Binary Tree	Trees
+5-3 Skewed Binary Tree, Full Binary Tree, Complete Binary Tree	Trees
+5-4 Representations of Binary Tree: Array vs. Linked List	Trees
+5-5 Traversal: Preorder, Inorder, Postorder	Trees
+5-6 Binary Tree: Copy, Check Identical, Sorting	Trees
+5-7 Thread Binary Tree	Trees
+5-8 Normal Tree to Binary Tree	Trees
+5-9 Forest to Binary Tree	Trees
+5-10 Forest Traversal	Trees
+5-11 Representing Sets Using Trees	Trees
+5-12 Binary Tree Uniqueness (using Preorder, Inorder, Postorder trails)	Trees
+5-13 Number of Binary Trees using N vertices	Trees
+5-14 Selection Tree: Winner Tree, Loser Tree	Trees
+6-1 Graph Representations	Graph, MST, Shortest Paths
+6-2 Graph Traversal: DFS, BFS	Graph, MST, Shortest Paths
+6-3 Check if Graph is Connected	Graph, MST, Shortest Paths
+6-4 Spanning Tree, MST	Graph, MST, Shortest Paths
+6-5 Shortest Path, Transitive Closure	Graph, MST, Shortest Paths
+6-6 Topological Sort	Graph, MST, Shortest Paths
 7-1 Search: Linear, Binary, Fibonacci, Interpolation	Search
 7-2 Sort: Insertion, Selection, Bubble	Sort
 7-3 Sort: Quick, Merge, Heap	Sort

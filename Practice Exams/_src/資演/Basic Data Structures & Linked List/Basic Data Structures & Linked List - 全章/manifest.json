@@ -1,0 +1,521 @@
+{
+ "group": "資演",
+ "chapter": "Basic Data Structures & Linked List",
+ "topic": "全章",
+ "subject": "演算法、資料結構",
+ "unit_key": "10-1 Array, Stack, Queue, Circular Queue",
+ "sections": [
+  {
+   "topic": "Array, Stack, Queue, Circular Queue",
+   "unit_key": "10-1 Array, Stack, Queue, Circular Queue",
+   "ids": [
+    "bae27ae502",
+    "85fd039f25",
+    "267b25e879",
+    "23b02d2a9d",
+    "m_31bffc4aa1f14a4b",
+    "m_a25040231e0ef18b",
+    "m_89c9a62223c5e0bf",
+    "m_f4112a66ac5dac1e",
+    "m_b8b2dd11815f534b",
+    "m_f28e3825a7c63d0d",
+    "m_fc4c1cc00a9bccc3",
+    "m_20a3976d34181b1a",
+    "m_a537272bcae375c0"
+   ]
+  },
+  {
+   "topic": "Singly／Doubly／Circular Linked List, Sentinel",
+   "unit_key": "10-2 Singly/Doubly/Circular Linked List, Sentinel",
+   "ids": [
+    "85fd039f25",
+    "m_2feaf21273deee0e",
+    "m_6265e48ec89fe368",
+    "m_0ec4e8217d2041da",
+    "m_31bffc4aa1f14a4b",
+    "m_db8f509a4ef7edbe",
+    "m_ccc7b180d34f7ee0",
+    "m_6c21c601fbd1877c",
+    "m_bce9709ee7f79a65",
+    "m_128ffe2c68dbf0fe",
+    "m_402625b294ecec77"
+   ]
+  },
+  {
+   "topic": "Rooted Trees",
+   "unit_key": "10-3 Rooted Trees",
+   "ids": [
+    "m_f872eb1a5848542b",
+    "m_2712347f166b50b0"
+   ]
+  },
+  {
+   "topic": "Array",
+   "unit_key": "2-2 Array",
+   "ids": [
+    "m_01db09e647f63719",
+    "m_31bffc4aa1f14a4b",
+    "267b25e879",
+    "m_20a3976d34181b1a"
+   ]
+  },
+  {
+   "topic": "Sparse Matrix",
+   "unit_key": "2-4 Sparse Matrix",
+   "ids": [
+    "m_01db09e647f63719"
+   ]
+  },
+  {
+   "topic": "Upper Triangular Matrix, Lower Triangular Matrix",
+   "unit_key": "2-5 Upper Triangular Matrix, Lower Triangular Matrix",
+   "ids": [
+    "363acb5ead"
+   ]
+  },
+  {
+   "topic": "Stack",
+   "unit_key": "3-1 Stack",
+   "ids": [
+    "m_f4112a66ac5dac1e",
+    "m_f28e3825a7c63d0d",
+    "m_70af92703995a9f8",
+    "m_6ea4fba88f9ab7d8",
+    "m_c01cae8e74279a73",
+    "m_a537272bcae375c0",
+    "m_9550009bf9f129ca",
+    "bae27ae502",
+    "m_fc4c1cc00a9bccc3",
+    "m_e9549c7b0b25260b",
+    "m_b8b2dd11815f534b"
+   ]
+  },
+  {
+   "topic": "Queue",
+   "unit_key": "3-2 Queue",
+   "ids": [
+    "m_f4112a66ac5dac1e",
+    "m_a25040231e0ef18b",
+    "m_f28e3825a7c63d0d",
+    "23b02d2a9d",
+    "m_a537272bcae375c0",
+    "m_89c9a62223c5e0bf",
+    "85fd039f25"
+   ]
+  },
+  {
+   "topic": "Prefix, Infix, Postfix",
+   "unit_key": "3-3 Prefix, Infix, Postfix",
+   "ids": [
+    "m_1abb5bae79099937",
+    "m_f4112a66ac5dac1e",
+    "m_657469907b948a2d",
+    "m_f872eb1a5848542b",
+    "m_d19603ba2f353185",
+    "m_00af7882d4ee9b5d",
+    "m_6ea4fba88f9ab7d8",
+    "m_c01cae8e74279a73",
+    "m_57f4d5ed3d2b9757",
+    "m_fc626a7b4c85a663",
+    "m_aadf92ac7a9394cc",
+    "m_fc4c1cc00a9bccc3",
+    "m_c80194bf7fa17ce7"
+   ]
+  },
+  {
+   "topic": "Linked List",
+   "unit_key": "4-1~4-2 Linked List",
+   "ids": [
+    "m_31bffc4aa1f14a4b",
+    "m_bce9709ee7f79a65",
+    "m_6265e48ec89fe368",
+    "m_db8f509a4ef7edbe",
+    "m_402625b294ecec77",
+    "m_0ec4e8217d2041da",
+    "42d8af50b3",
+    "m_128ffe2c68dbf0fe",
+    "m_6c21c601fbd1877c",
+    "4109c4df50",
+    "m_2feaf21273deee0e"
+   ]
+  },
+  {
+   "topic": "Linked Stack, Linked Queue",
+   "unit_key": "4-3 Linked Stack, Linked Queue",
+   "ids": [
+    "42d8af50b3",
+    "4109c4df50"
+   ]
+  },
+  {
+   "topic": "Doubly Linked List",
+   "unit_key": "4-5 Doubly Linked List",
+   "ids": [
+    "m_31bffc4aa1f14a4b",
+    "42d8af50b3",
+    "m_ccc7b180d34f7ee0",
+    "4109c4df50",
+    "85fd039f25"
+   ]
+  },
+  {
+   "topic": "Representing Polynomial, Sparse Matrix Using Linked List",
+   "unit_key": "4-6 Representing Polynomial, Sparse Matrix Using Linked List",
+   "ids": [
+    "m_01db09e647f63719"
+   ]
+  },
+  {
+   "topic": "Length(), Concatenate, Reverse",
+   "unit_key": "4-7 Length(), Concatenate, Reverse",
+   "ids": [
+    "m_db8f509a4ef7edbe"
+   ]
+  },
+  {
+   "topic": "Equivalence Relations",
+   "unit_key": "4-8 Equivalence Relations",
+   "ids": [
+    "m_eef5a807b35b5cdc"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "bae27ae502",
+   "year": 100,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/bae27ae502.webp"
+  },
+  {
+   "id": "85fd039f25",
+   "year": 100,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/85fd039f25.webp"
+  },
+  {
+   "id": "267b25e879",
+   "year": 101,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/267b25e879.webp"
+  },
+  {
+   "id": "23b02d2a9d",
+   "year": 101,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/23b02d2a9d.webp"
+  },
+  {
+   "id": "m_31bffc4aa1f14a4b",
+   "year": 104,
+   "school": "台大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/m_31bffc4aa1f14a4b.webp"
+  },
+  {
+   "id": "m_a25040231e0ef18b",
+   "year": 104,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_a25040231e0ef18b.webp"
+  },
+  {
+   "id": "m_89c9a62223c5e0bf",
+   "year": 104,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_89c9a62223c5e0bf.webp"
+  },
+  {
+   "id": "m_f4112a66ac5dac1e",
+   "year": 102,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_f4112a66ac5dac1e.webp"
+  },
+  {
+   "id": "m_b8b2dd11815f534b",
+   "year": 107,
+   "school": "台大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_b8b2dd11815f534b.webp"
+  },
+  {
+   "id": "m_f28e3825a7c63d0d",
+   "year": 107,
+   "school": "台大",
+   "paper": "資料結構與演算法",
+   "qnum": "QV",
+   "url": "https://img.ptsfu.org/m_f28e3825a7c63d0d.webp"
+  },
+  {
+   "id": "m_fc4c1cc00a9bccc3",
+   "year": 101,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_fc4c1cc00a9bccc3.webp"
+  },
+  {
+   "id": "m_20a3976d34181b1a",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q16",
+   "url": "https://img.ptsfu.org/m_20a3976d34181b1a.webp"
+  },
+  {
+   "id": "m_a537272bcae375c0",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q30",
+   "url": "https://img.ptsfu.org/m_a537272bcae375c0.webp"
+  },
+  {
+   "id": "m_2feaf21273deee0e",
+   "year": 101,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/m_2feaf21273deee0e.webp"
+  },
+  {
+   "id": "m_6265e48ec89fe368",
+   "year": 101,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q14",
+   "url": "https://img.ptsfu.org/m_6265e48ec89fe368.webp"
+  },
+  {
+   "id": "m_0ec4e8217d2041da",
+   "year": 101,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q15",
+   "url": "https://img.ptsfu.org/m_0ec4e8217d2041da.webp"
+  },
+  {
+   "id": "m_db8f509a4ef7edbe",
+   "year": 107,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_db8f509a4ef7edbe.webp"
+  },
+  {
+   "id": "m_ccc7b180d34f7ee0",
+   "year": 104,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_ccc7b180d34f7ee0.webp"
+  },
+  {
+   "id": "m_6c21c601fbd1877c",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/m_6c21c601fbd1877c.webp"
+  },
+  {
+   "id": "m_bce9709ee7f79a65",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/m_bce9709ee7f79a65.webp"
+  },
+  {
+   "id": "m_128ffe2c68dbf0fe",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q9",
+   "url": "https://img.ptsfu.org/m_128ffe2c68dbf0fe.webp"
+  },
+  {
+   "id": "m_402625b294ecec77",
+   "year": 106,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_402625b294ecec77.webp"
+  },
+  {
+   "id": "m_f872eb1a5848542b",
+   "year": 105,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/m_f872eb1a5848542b.webp"
+  },
+  {
+   "id": "m_2712347f166b50b0",
+   "year": 104,
+   "school": "台大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_2712347f166b50b0.webp"
+  },
+  {
+   "id": "m_01db09e647f63719",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q17",
+   "url": "https://img.ptsfu.org/m_01db09e647f63719.webp"
+  },
+  {
+   "id": "363acb5ead",
+   "year": 104,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/363acb5ead.webp"
+  },
+  {
+   "id": "m_70af92703995a9f8",
+   "year": 100,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_70af92703995a9f8.webp"
+  },
+  {
+   "id": "m_6ea4fba88f9ab7d8",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_6ea4fba88f9ab7d8.webp"
+  },
+  {
+   "id": "m_c01cae8e74279a73",
+   "year": 104,
+   "school": "台大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_c01cae8e74279a73.webp"
+  },
+  {
+   "id": "m_9550009bf9f129ca",
+   "year": 100,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_9550009bf9f129ca.webp"
+  },
+  {
+   "id": "m_e9549c7b0b25260b",
+   "year": 100,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_e9549c7b0b25260b.webp"
+  },
+  {
+   "id": "m_1abb5bae79099937",
+   "year": 104,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_1abb5bae79099937.webp"
+  },
+  {
+   "id": "m_657469907b948a2d",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_657469907b948a2d.webp"
+  },
+  {
+   "id": "m_d19603ba2f353185",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_d19603ba2f353185.webp"
+  },
+  {
+   "id": "m_00af7882d4ee9b5d",
+   "year": 106,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_00af7882d4ee9b5d.webp"
+  },
+  {
+   "id": "m_57f4d5ed3d2b9757",
+   "year": 101,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_57f4d5ed3d2b9757.webp"
+  },
+  {
+   "id": "m_fc626a7b4c85a663",
+   "year": 102,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_fc626a7b4c85a663.webp"
+  },
+  {
+   "id": "m_aadf92ac7a9394cc",
+   "year": 101,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_aadf92ac7a9394cc.webp"
+  },
+  {
+   "id": "m_c80194bf7fa17ce7",
+   "year": 100,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/m_c80194bf7fa17ce7.webp"
+  },
+  {
+   "id": "42d8af50b3",
+   "year": 103,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/42d8af50b3.webp"
+  },
+  {
+   "id": "4109c4df50",
+   "year": 103,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/4109c4df50.webp"
+  },
+  {
+   "id": "m_eef5a807b35b5cdc",
+   "year": 105,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q25",
+   "url": "https://img.ptsfu.org/m_eef5a807b35b5cdc.webp"
+  }
+ ]
+}

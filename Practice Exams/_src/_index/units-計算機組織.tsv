@@ -66,37 +66,37 @@ Ripple-Carry Adder	Arithmetic
 Shift-Add Multiplication	Arithmetic
 SIMD	Arithmetic
 Wallace Tree	Arithmetic
-Common Framework For Memory Hierarchy	Virtual Memory
-Page Table, Page Fault, Dirty Bit, Reference Bit	Virtual Memory
-Protection Mechanism	Virtual Memory
-TLB, Effective Access Time	Virtual Memory
-VIPT	Virtual Memory
-VM	Virtual Memory
-CUDA	GPU
-DNN Accelerators, Google TPU	GPU
-GPU System Architectures	GPU
-Intro to GPU	GPU
-Mapping Applications to GPUs	GPU
-Mem Hierarchy: Registers, Scratch Pad, L1/L2, HBM, Coalesced Access	GPU
-MLPerf, AI Inference Benchmarks	GPU
-NVIDIA GH200, Grace Hopper Superchip	GPU
-SIMD, Vector Processors (GPU's Predecessor)	GPU
-SIMT, Warp, Warp Scheduler, Warp Divergence	GPU
-Dependability, Reliability, Availability (MTTF, MTBF, MTTR)	ECC
-ECC: Parity Bit, Hamming SEC / SECDED	ECC
-Memory Dependability	ECC
-RAID 0/1/5/6	ECC
-Flynn Taxonomy (SISD, SIMD, MIMD, SPMD)	Multiprocessors and Parallelism
-Hardware Multithreading: Fine-Grained, Coarse-Grained, SMT	Multiprocessors and Parallelism
-Memory Consistency Models (SC, TSO, Relaxed)	Multiprocessors and Parallelism
-Message Passing, MPP, Clusters, WSC	Multiprocessors and Parallelism
-UMA vs. NUMA, Shared Memory	Multiprocessors and Parallelism
+Common Framework For Memory Hierarchy	Memory & Virtual Memory
+Page Table, Page Fault, Dirty Bit, Reference Bit	Memory & Virtual Memory
+Protection Mechanism	Memory & Virtual Memory
+TLB, Effective Access Time	Memory & Virtual Memory
+VIPT	Memory & Virtual Memory
+VM	Memory & Virtual Memory
+CUDA	Multiprocessors, Parallelism & GPU
+DNN Accelerators, Google TPU	Multiprocessors, Parallelism & GPU
+GPU System Architectures	Multiprocessors, Parallelism & GPU
+Intro to GPU	Multiprocessors, Parallelism & GPU
+Mapping Applications to GPUs	Multiprocessors, Parallelism & GPU
+Mem Hierarchy: Registers, Scratch Pad, L1/L2, HBM, Coalesced Access	Multiprocessors, Parallelism & GPU
+MLPerf, AI Inference Benchmarks	Multiprocessors, Parallelism & GPU
+NVIDIA GH200, Grace Hopper Superchip	Multiprocessors, Parallelism & GPU
+SIMD, Vector Processors (GPU's Predecessor)	Multiprocessors, Parallelism & GPU
+SIMT, Warp, Warp Scheduler, Warp Divergence	Multiprocessors, Parallelism & GPU
+Dependability, Reliability, Availability (MTTF, MTBF, MTTR)	Mass-Storage & ECC
+ECC: Parity Bit, Hamming SEC / SECDED	Mass-Storage & ECC
+Memory Dependability	Mass-Storage & ECC
+RAID 0/1/5/6	Mass-Storage & ECC
+Flynn Taxonomy (SISD, SIMD, MIMD, SPMD)	Multiprocessors, Parallelism & GPU
+Hardware Multithreading: Fine-Grained, Coarse-Grained, SMT	Multiprocessors, Parallelism & GPU
+Memory Consistency Models (SC, TSO, Relaxed)	Multiprocessors, Parallelism & GPU
+Message Passing, MPP, Clusters, WSC	Multiprocessors, Parallelism & GPU
+UMA vs. NUMA, Shared Memory	Multiprocessors, Parallelism & GPU
 HDD, SSD	Storage and I/O
 I/O Communication: Polling, Interrupt, DMA	Storage and I/O
 I/O System Performance and Design	Storage and I/O
 Synchronous Bus, Asynchronous Bus, Arbitration, Bandwidth	Storage and I/O
 IC Fabrication, Wafer, Die Yield, Cost	IC
-Quantum Computing: Qubits, Superposition, Entanglement, Quantum Gates	Multiprocessors and Parallelism
+Quantum Computing: Qubits, Superposition, Entanglement, Quantum Gates	Multiprocessors, Parallelism & GPU
 計算機組織§1-1 Number Systems, Base Conversion, Bits Required	數位邏輯
 計算機組織§1-2 Signed Numbers: Sign-Magnitude, Complements, Binary Arithmetic	數位邏輯
 計算機組織§2-1 Logic Gates, Truth Tables, NAND/NOR Implementation	數位邏輯
