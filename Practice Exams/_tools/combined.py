@@ -168,7 +168,7 @@ def _highlight_line_options(md_text, selected_letters, is_neg, calls, token_pref
             out.append(ln)
             i += 1
             continue
-        if in_code:
+        if in_code or ln.lstrip().startswith("|"):
             out.append(ln)
             i += 1
             continue
@@ -233,6 +233,8 @@ def _highlight_line_options(md_text, selected_letters, is_neg, calls, token_pref
 
 def _find_inline_option_spans(line):
     """Find sequential option markers (A)(B)... or (a)(b)... outside $...$ math."""
+    if line.lstrip().startswith("|"):
+        return []
     # Mask inline math $...$ and inline code `...` so we don't match inside them
     masked = list(line)
     in_math = False
