@@ -140,22 +140,56 @@ def _wrap_typst_ans(md_fragment, is_neg):
     return f"#{fn}[{typ}]"
 
 
+def _has_upper_options(lines):
+    in_code = False
+    for ln in lines:
+        if ln.lstrip().startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code or ln.lstrip().startswith("|"):
+            continue
+        m = LINE_OPT_RE.match(ln)
+        if m and m.group(2).isupper() and m.group(2) in "ABCDEFGH":
+            return True
+        hits = _find_inline_option_spans(ln)
+        if hits and hits[0][3].isupper():
+            return True
+    return False
+
+
+def _find_last_option_group_start(lines, has_upper_opts):
+    """Return the line index where the final option group ('(A)'/'(a)') starts, or 0."""
+    starts = []
+    in_code = False
+    for idx, ln in enumerate(lines):
+        if ln.lstrip().startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code or ln.lstrip().startswith("|"):
+            continue
+        m = LINE_OPT_RE.match(ln)
+        if m and m.group(2).upper() == "A" and (not has_upper_opts or m.group(2).isupper()):
+            starts.append(idx)
+            continue
+        if not m:
+            hits = _find_inline_option_spans(ln)
+            if hits and (not has_upper_opts or hits[0][3].isupper()):
+                starts.append(idx)
+    return starts[-1] if starts else 0
+
+
 def _highlight_line_options(md_text, selected_letters, is_neg, calls, token_prefix="OPTANS"):
     """Highlight line-based options like '(A) ...' or '(a). ...' in md_text.
 
     If uppercase options '(A)'/'(B)'... exist in md_text, only match uppercase
     option labels so lowercase statement items '(a)'/'(b)'/'(c)' are untouched.
+    When a transcription repeats an earlier subquestion's options, only highlight
+    the final option group.
     Returns (new_md_text, matched_letters).
     """
     lines = md_text.split("\n")
-    has_upper_opts = any(
-        (m := LINE_OPT_RE.match(ln)) and m.group(2).isupper() and m.group(2) in "ABCDEFGH"
-        for ln in lines
-    ) or any(
-        hits and hits[0][3].isupper()
-        for ln in lines
-        for hits in [_find_inline_option_spans(ln)]
-    )
+    has_upper_opts = _has_upper_options(lines)
+    start_line = _find_last_option_group_start(lines, has_upper_opts)
 
     out = []
     matched = set()
@@ -168,7 +202,7 @@ def _highlight_line_options(md_text, selected_letters, is_neg, calls, token_pref
             out.append(ln)
             i += 1
             continue
-        if in_code or ln.lstrip().startswith("|"):
+        if in_code or i < start_line or ln.lstrip().startswith("|"):
             out.append(ln)
             i += 1
             continue
@@ -505,8 +539,17 @@ def apply_answer_to_question(qid, md_text, calls, stats):
     # 1. Pure or alternative/full-credit multiple choice
     if PURE_MC_RE.fullmatch(main_md) or ALT_MC_RE.fullmatch(main_md):
         letters = set(re.findall(r"\(([A-Z])\)", main_md))
-        first_opt = re.search(r"(?m)^\s*\([A-Za-z]\)\.?\s*", md_text)
-        stem = md_text[:first_opt.start()] if first_opt else md_text
+        md_lines = md_text.split("\n")
+        has_upper = _has_upper_options(md_lines)
+        opt_start = _find_last_option_group_start(md_lines, has_upper)
+        # Use only the stem of the final subquestion (after any earlier option block)
+        prev_opt_end = 0
+        for idx in range(opt_start - 1, -1, -1):
+            m_prev = LINE_OPT_RE.match(md_lines[idx])
+            if m_prev and (not has_upper or m_prev.group(2).isupper()):
+                prev_opt_end = idx + 1
+                break
+        stem = "\n".join(md_lines[prev_opt_end:opt_start]) if opt_start > 0 else md_text
         is_neg = is_negative_stem(stem)
         new_md, matched = _highlight_line_options(md_text, letters, is_neg, calls)
         if is_neg:
