@@ -475,7 +475,7 @@ def _apply_grouped_mc(md_text, main_md, calls):
             return md_text, None, False
         qnum = m.group(1)
         ans_str = m.group(2).strip()
-        letters = set(re.findall(r"\(([A-Z])\)", ans_str))
+        letters = set(re.findall(r"\(([A-Z])\)", ans_str.split("[?]", 1)[0]))
         if not letters:
             return md_text, None, False
         sub_answers[qnum] = (letters, ans_str)
@@ -538,7 +538,7 @@ def apply_answer_to_question(qid, md_text, calls, stats):
 
     # 1. Pure or alternative/full-credit multiple choice
     if PURE_MC_RE.fullmatch(main_md) or ALT_MC_RE.fullmatch(main_md):
-        letters = set(re.findall(r"\(([A-Z])\)", main_md))
+        letters = set(re.findall(r"\(([A-Z])\)", main_md.split("[?]", 1)[0]))
         md_lines = md_text.split("\n")
         has_upper = _has_upper_options(md_lines)
         opt_start = _find_last_option_group_start(md_lines, has_upper)
