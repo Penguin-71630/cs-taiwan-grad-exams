@@ -503,7 +503,7 @@ def _apply_grouped_mc(md_text, main_md, calls):
         stem = part[:first_opt.start()] if first_opt else part
         is_neg = is_negative_stem(stem)
         new_part, matched = _highlight_line_options(part, letters, is_neg, calls, token_prefix="GRPANS")
-        if matched < letters:
+        if matched < letters or "或" in ans_str or "均給分" in ans_str or "[?]" in ans_str:
             unmatched.append((is_neg, f"Q{qnum}: {ans_str}"))
         out_parts.append(new_part)
 
