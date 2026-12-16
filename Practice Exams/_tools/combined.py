@@ -49,10 +49,12 @@ from scoring import page as scoring_page  # noqa: E402
 
 PE = Path(__file__).resolve().parents[1]
 REPO = PE.parent
+EDIR = PE / "_src" / "_e"
 
-# Configurable colors (also exposed as --color-pos / --color-neg and Typst #let vars)
+# Configurable colors (also exposed as --color-pos / --color-neg / --color-expl and Typst #let vars)
 COLOR_POS = "#068a11"
 COLOR_NEG = "#b31d27"
+COLOR_EXPL = "#3d4f5f"
 QUESTION_GAP = "1.0em"
 
 # Negative-stem patterns for multiple-choice questions asking for wrong/false statements
@@ -124,6 +126,16 @@ def load_answer_raw(qid):
             main_lines.append(ln)
     main = "\n".join(main_lines).strip()
     return mark, main, note_lines, False
+
+
+@lru_cache(maxsize=None)
+def load_explanation_raw(qid):
+    """Return optional brief explanation Markdown from _src/_e/<qid>.md."""
+    path = EDIR / f"{qid}.md"
+    try:
+        return path.read_text(encoding="utf-8").strip()
+    except FileNotFoundError:
+        return ""
 
 
 def _split_trailing_break(text):
@@ -524,8 +536,8 @@ def _render_answer_block(lines_with_polarity):
     return f"#ans-block({bar_col})[\n{inner}\n]"
 
 
-def apply_answer_to_question(qid, md_text, calls, stats):
-    """Integrate _src/_a/<qid>.md into md_text + optional trailing answer block.
+def apply_answer_to_question(qid, md_text, calls, stats, include_explain=True):
+    """Integrate _src/_a/<qid>.md (and optional _src/_e/<qid>.md) into md_text + trailing blocks.
 
     Returns (new_md_text, mark_str, extra_typst_block).
     """
@@ -629,6 +641,14 @@ def apply_answer_to_question(qid, md_text, calls, stats):
             else:
                 extra_blocks.append(_render_answer_block([(False, f"**答：** {main_md}")]))
 
+    if include_explain:
+        expl_md = load_explanation_raw(qid)
+        if expl_md:
+            stats["explained"] = stats.get("explained", 0) + 1
+            expl_typ = md_to_typst(expl_md).strip()
+            sep = " \\\n" if re.match(r"^Q\d+\s*:", expl_md) else " "
+            extra_blocks.append(f"#expl-block[#text(weight: \"bold\")[解析：]{sep}{expl_typ}]")
+
     if note_lines:
         note_md = "\n".join(note_lines)
         extra_blocks.append(f"#block(width: 100%, above: 0.35em, below: 0pt)[{md_to_typst(note_md).strip()}]")
@@ -636,14 +656,23 @@ def apply_answer_to_question(qid, md_text, calls, stats):
     return md_text, mark, "\n".join(extra_blocks)
 
 
-def build_combined_topic(src, out_pdf, color_pos=COLOR_POS, color_neg=COLOR_NEG, gap=QUESTION_GAP, stats=None):
+def build_combined_topic(
+    src,
+    out_pdf,
+    color_pos=COLOR_POS,
+    color_neg=COLOR_NEG,
+    color_expl=COLOR_EXPL,
+    gap=QUESTION_GAP,
+    include_explain=True,
+    stats=None,
+):
     """Build one combined Question + Answer topic PDF."""
     if stats is None:
         stats = {
             "mc_pos": 0, "mc_neg": 0, "mc_fallback": 0,
             "grouped_inline": 0, "tf_single": 0,
             "tf_multi_inline": 0, "tf_multi_block": 0,
-            "written": 0, "missing": 0,
+            "written": 0, "missing": 0, "explained": 0,
         }
     src = Path(src)
     man = json.loads((src / "manifest.json").read_text())
@@ -691,7 +720,9 @@ def build_combined_topic(src, out_pdf, color_pos=COLOR_POS, color_neg=COLOR_NEG,
             md_text, figure_calls = crop_figures(q, md_text, img)
             calls.update(figure_calls)
 
-        md_text, mark, answer_block = apply_answer_to_question(q["id"], md_text, calls, stats)
+        md_text, mark, answer_block = apply_answer_to_question(
+            q["id"], md_text, calls, stats, include_explain=include_explain
+        )
 
         content = md_to_typst(md_text)
         for token, call in calls.items():
@@ -741,6 +772,7 @@ def build_combined_topic(src, out_pdf, color_pos=COLOR_POS, color_neg=COLOR_NEG,
 #let GAP = {gap}
 #let COLOR_POS = rgb({tstr(color_pos)})
 #let COLOR_NEG = rgb({tstr(color_neg)})
+#let COLOR_EXPL = rgb({tstr(color_expl)})
 #let ans-pos(body) = {{ set text(fill: COLOR_POS); body }}
 #let ans-neg(body) = {{ set text(fill: COLOR_NEG); body }}
 #let ans-block(col, body) = block(
@@ -750,6 +782,14 @@ def build_combined_topic(src, out_pdf, color_pos=COLOR_POS, color_neg=COLOR_NEG,
   inset: (left: 7pt, y: 2pt),
   stroke: (left: 1.8pt + col),
   body,
+)
+#let expl-block(body) = block(
+  width: 100%,
+  above: 0.45em,
+  below: 0pt,
+  inset: (left: 7pt, y: 2pt),
+  stroke: (left: 1.5pt + luma(185)),
+  {{ set text(size: 9pt, fill: COLOR_EXPL); body }},
 )
 #let ident = sym.equiv
 
@@ -833,7 +873,14 @@ def _prefetch_figures(manifests):
         list(pool.map(_job, needed.values()))
 
 
-def build_all_tiers(out_dir, color_pos=COLOR_POS, color_neg=COLOR_NEG, gap=QUESTION_GAP):
+def build_all_tiers(
+    out_dir,
+    color_pos=COLOR_POS,
+    color_neg=COLOR_NEG,
+    color_expl=COLOR_EXPL,
+    gap=QUESTION_GAP,
+    include_explain=True,
+):
     """Build all 8 Tier combined Question + Answer PDFs (same grouping as tiers.py)."""
     out_dir = Path(out_dir).expanduser().resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -860,7 +907,7 @@ def build_all_tiers(out_dir, color_pos=COLOR_POS, color_neg=COLOR_NEG, gap=QUEST
         "mc_pos": 0, "mc_neg": 0, "mc_fallback": 0,
         "grouped_inline": 0, "tf_single": 0,
         "tf_multi_inline": 0, "tf_multi_block": 0,
-        "written": 0, "missing": 0,
+        "written": 0, "missing": 0, "explained": 0,
     }
 
     with tempfile.TemporaryDirectory(prefix="combined-tiers-") as tmp_str:
@@ -871,7 +918,16 @@ def build_all_tiers(out_dir, color_pos=COLOR_POS, color_neg=COLOR_NEG, gap=QUEST
             g = m["group"]
             key = (g, m["chapter"], m["topic"])
             tpdf = TMP / "topics" / g / f"{m['chapter']} - {m['topic']}.pdf"
-            build_combined_topic(m["_src_dir"], tpdf, color_pos=color_pos, color_neg=color_neg, gap=gap, stats=stats)
+            build_combined_topic(
+                m["_src_dir"],
+                tpdf,
+                color_pos=color_pos,
+                color_neg=color_neg,
+                color_expl=color_expl,
+                gap=gap,
+                include_explain=include_explain,
+                stats=stats,
+            )
             topic_pdfs[key] = tpdf
 
         for g in ("計系", "資演", "數學"):
@@ -1014,7 +1070,9 @@ def main(argv=None):
     parser.add_argument("--topic", nargs=2, metavar=("SRC_DIR", "OUT_PDF"), help="Build a single topic PDF")
     parser.add_argument("--color-pos", default=COLOR_POS, help=f"Positive answer color (default {COLOR_POS})")
     parser.add_argument("--color-neg", default=COLOR_NEG, help=f"Negative answer color (default {COLOR_NEG})")
+    parser.add_argument("--color-expl", default=COLOR_EXPL, help=f"Explanation text color (default {COLOR_EXPL})")
     parser.add_argument("--gap", default=QUESTION_GAP, help=f"Gap between questions (default {QUESTION_GAP})")
+    parser.add_argument("--no-explain", action="store_true", help="Omit _src/_e/ explanations")
     args = parser.parse_args(argv)
 
     if args.topic:
@@ -1023,7 +1081,9 @@ def main(argv=None):
             args.topic[1],
             color_pos=args.color_pos,
             color_neg=args.color_neg,
+            color_expl=args.color_expl,
             gap=args.gap,
+            include_explain=not args.no_explain,
         )
         print(f"built {args.topic[1]} with {n} questions")
     else:
@@ -1031,7 +1091,9 @@ def main(argv=None):
             args.out,
             color_pos=args.color_pos,
             color_neg=args.color_neg,
+            color_expl=args.color_expl,
             gap=args.gap,
+            include_explain=not args.no_explain,
         )
     return 0
 
