@@ -14,20 +14,20 @@
 5-5 Las Vegas vs. Monte Carlo Algorithms	Randomized Algorithms
 6-1~6-4 Heap	Heap
 6-5 Priority Queues	Heap
-7-1 Quicksort	Quicksort
-7-2 Performance of Quicksort	Quicksort
-7-3 Randomized Pivoting	Quicksort
-7-4 Analysis of Quicksort	Quicksort
-8-1 Lower Bounds for Sorting	Linear Sorting
-8-2 Counting Sort	Linear Sorting
-8-3 Radix Sort	Linear Sorting
-8-4 Bucket Sort	Linear Sorting
+7-1 Quicksort	Sort
+7-2 Performance of Quicksort	Sort
+7-3 Randomized Pivoting	Sort
+7-4 Analysis of Quicksort	Sort
+8-1 Lower Bounds for Sorting	Sort
+8-2 Counting Sort	Sort
+8-3 Radix Sort	Sort
+8-4 Bucket Sort	Sort
 9-1 O(n) for Selecting Min/Max	Nth Element
 9-2 O(n) Randomized Select, nth_element()	Nth Element
 9-3 Median of Medians	Nth Element
-10-1 Array, Stack, Queue, Circular Queue	Basic Data Structures
-10-2 Singly/Doubly/Circular Linked List, Sentinel	Basic Data Structures
-10-3 Rooted Trees	Basic Data Structures
+10-1 Array, Stack, Queue, Circular Queue	Basic Data Structures & Linked List
+10-2 Singly/Doubly/Circular Linked List, Sentinel	Basic Data Structures & Linked List
+10-3 Rooted Trees	Basic Data Structures & Linked List
 11-2 Hash Tables, Load Factor	Hash
 11-3 Divsion/Multiplication Method, Universal Hashing, Perfect Hashing	Hash
 11-4 Linear/Quadratic Probing, Double Hashing, Uniform Hashing	Hash
@@ -48,28 +48,28 @@
 16-4 Dynamic Tables	Amortized Analysis
 17-1 Dynamic Order Statistics	Augmenting Data Structure
 17-2 How to Augment a Data Structure	Augmenting Data Structure
-18-1 B-tree Definition	B-tree
-18-2 B-tree Operations	B-tree
-18-3 B-tree Deleting a Key	B-tree
+18-1 B-tree Definition	Advanced Tree
+18-2 B-tree Operations	Advanced Tree
+18-3 B-tree Deleting a Key	Advanced Tree
 19-1 DSU Operations	DSU
 19-2 Linked-list Representation	DSU
 19-3 DSU Optimizations: Union by Rank, Path Compression	DSU
 19-4 DSU Complexity Analysis: alpha(n)	DSU
-20-1 Adjacency List, Adjacency Matrix	Graph Basics
-20-2 BFS, BFS Tree	Graph Basics
-20-3 DFS, White-Path, Tree/Back/Forward/Crossing Edge, BCC	Graph Basics
-20-4 Topological Sort	Graph Basics
-20-5 SCC, Kosaraju, Tarjan	Graph Basics
-21-1 Cut Property	MST
-21-2 Kruskal, Prim	MST
-22-1 Bellman-Ford	Shortest Paths
-22-2 Single-Source Shortest Path in DAGs	Shortest Paths
-22-3 Dijkstra, Dijkstra with Fibonacci Heap	Shortest Paths
-22-4 差分約束系統	Shortest Paths
-22-5 Proofs: 三角不等式, Convergence, Relaxation, 前驅子圖	Shortest Paths
-23-1 Shortest Paths and Matrix Multiplication	Shortest Paths
-23-2 Floyd Warshall	Shortest Paths
-23-3 Johnson	Shortest Paths
+20-1 Adjacency List, Adjacency Matrix	Graph, MST, Shortest Paths
+20-2 BFS, BFS Tree	Graph, MST, Shortest Paths
+20-3 DFS, White-Path, Tree/Back/Forward/Crossing Edge, BCC	Graph, MST, Shortest Paths
+20-4 Topological Sort	Graph, MST, Shortest Paths
+20-5 SCC, Kosaraju, Tarjan	Graph, MST, Shortest Paths
+21-1 Cut Property	Graph, MST, Shortest Paths
+21-2 Kruskal, Prim	Graph, MST, Shortest Paths
+22-1 Bellman-Ford	Graph, MST, Shortest Paths
+22-2 Single-Source Shortest Path in DAGs	Graph, MST, Shortest Paths
+22-3 Dijkstra, Dijkstra with Fibonacci Heap	Graph, MST, Shortest Paths
+22-4 差分約束系統	Graph, MST, Shortest Paths
+22-5 Proofs: 三角不等式, Convergence, Relaxation, 前驅子圖	Graph, MST, Shortest Paths
+23-1 Shortest Paths and Matrix Multiplication	Graph, MST, Shortest Paths
+23-2 Floyd Warshall	Graph, MST, Shortest Paths
+23-3 Johnson	Graph, MST, Shortest Paths
 24-1 Capacity, Residual, Augmenting Path	Flow
 24-2 Edmonds-Karp	Flow
 24-2 Ford-Fulkerson	Flow
@@ -117,7 +117,7 @@
 37-1 Line-Segment Intersection, Sweep Line, Point in Polygon	Computational Geometry
 37-2 Closest Pair of Points, Voronoi Diagram	Computational Geometry
 37-3 Convex Hull: Graham Scan, Jarvis March, Farthest Pair	Computational Geometry
-Borůvka, Sollin	MST
+Borůvka, Sollin	Graph, MST, Shortest Paths
 Dinic	Flow
 Suffix Tree	String
 演算法§1-1 Data Types, Literals, Type Conversion, sizeof	程式語言

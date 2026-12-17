@@ -1,0 +1,388 @@
+{
+ "group": "計系",
+ "chapter": "MIPS ／ RISC-V",
+ "topic": "全章",
+ "subject": "計算機組織",
+ "unit_key": "2's Complement, Sign Extension",
+ "sections": [
+  {
+   "topic": "2's Complement, Sign Extension",
+   "unit_key": "2's Complement, Sign Extension",
+   "ids": [
+    "m_7c5087e7e945137e",
+    "01c7b67473",
+    "e5645b7461",
+    "81b94ace6b",
+    "m_5d8addfacb65a0a4",
+    "m_949e7f6f95d47ee5",
+    "m_dd2946df3a02b9aa"
+   ]
+  },
+  {
+   "topic": "add, sub, lw, sw, 32 General Purpose Registers",
+   "unit_key": "add, sub, lw, sw, 32 General Purpose Registers",
+   "ids": [
+    "m_7c5087e7e945137e",
+    "m_a38e36c1743b239c",
+    "m_203388e183005a29",
+    "a7d5e2b1bb",
+    "m_9327a982c24b9c31",
+    "m_1f40f62c4809cf38",
+    "m_f7ee91af69138f26",
+    "858fa7097b"
+   ]
+  },
+  {
+   "topic": "(RV) R／I／S／B／U／J Types, (MIPS) R／I／J Types",
+   "unit_key": "(RV) R/I/S/B/U/J Types, (MIPS) R/I/J Types",
+   "ids": [
+    "m_7c5087e7e945137e",
+    "m_a38e36c1743b239c",
+    "m_92e60a4f41f2fd7c"
+   ]
+  },
+  {
+   "topic": "Compile and Start a Program",
+   "unit_key": "Compile and Start a Program",
+   "ids": [
+    "m_ee22df88ef4c380d",
+    "4f360782d1",
+    "m_828578c33d1ef8eb"
+   ]
+  },
+  {
+   "topic": "Instruction Set Principles: ISA Classes, RISC vs. CISC, Word Size",
+   "unit_key": "Instruction Set Principles: ISA Classes, RISC vs. CISC, Word Size",
+   "ids": [
+    "a7d5e2b1bb",
+    "m_e8842a4529b6b6f1",
+    "m_80c7727f2cfc9bb1",
+    "m_e4a29f4decf72fc5",
+    "m_9327a982c24b9c31",
+    "m_1f40f62c4809cf38",
+    "13d501df4f",
+    "m_163e16fe3a598fda"
+   ]
+  },
+  {
+   "topic": "Procedure Call",
+   "unit_key": "Procedure Call",
+   "ids": [
+    "m_152a17b392740845",
+    "m_1f40f62c4809cf38"
+   ]
+  },
+  {
+   "topic": "TAS, TTAS, Spinlock, CAS, ABA Problem, Consensus Number",
+   "unit_key": "TAS, TTAS, Spinlock, CAS, ABA Problem, Consensus Number",
+   "ids": [
+    "m_84557777d2c1129b",
+    "m_2f64b549f823778d"
+   ]
+  },
+  {
+   "topic": "Wide Immediates, Addressing (PC-relative vs. Pseudodirect)",
+   "unit_key": "Wide Immediates, Addressing (PC-relative vs. Pseudodirect)",
+   "ids": [
+    "45ed01c14d",
+    "a7d5e2b1bb",
+    "0ebf1c68d0",
+    "m_92e60a4f41f2fd7c",
+    "m_ece7dbdc3f3cba43",
+    "13d501df4f",
+    "m_2ab5e171fc107d2d",
+    "m_5d8addfacb65a0a4",
+    "m_137918f0df732c49"
+   ]
+  },
+  {
+   "topic": "and, or, xor, sll, srl, sra",
+   "unit_key": "and, or, xor, sll, srl, sra",
+   "ids": [
+    "m_949e7f6f95d47ee5",
+    "m_f7ee91af69138f26",
+    "858fa7097b"
+   ]
+  },
+  {
+   "topic": "beq, bne, blt, PC-relative Offset",
+   "unit_key": "beq, bne, blt, PC-relative Offset",
+   "ids": [
+    "45ed01c14d",
+    "m_83c881b3a45f21c1",
+    "m_3ab4ce9d30b6db5f",
+    "0ebf1c68d0",
+    "m_92e60a4f41f2fd7c",
+    "m_ece7dbdc3f3cba43",
+    "m_2ab5e171fc107d2d",
+    "m_137918f0df732c49"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "m_7c5087e7e945137e",
+   "year": 104,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_7c5087e7e945137e.webp"
+  },
+  {
+   "id": "01c7b67473",
+   "year": 104,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/01c7b67473.webp"
+  },
+  {
+   "id": "e5645b7461",
+   "year": 106,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/e5645b7461.webp"
+  },
+  {
+   "id": "81b94ace6b",
+   "year": 103,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/81b94ace6b.webp"
+  },
+  {
+   "id": "m_5d8addfacb65a0a4",
+   "year": 104,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/m_5d8addfacb65a0a4.webp"
+  },
+  {
+   "id": "m_949e7f6f95d47ee5",
+   "year": 102,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_949e7f6f95d47ee5.webp"
+  },
+  {
+   "id": "m_dd2946df3a02b9aa",
+   "year": 106,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/m_dd2946df3a02b9aa.webp"
+  },
+  {
+   "id": "m_a38e36c1743b239c",
+   "year": 106,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_a38e36c1743b239c.webp"
+  },
+  {
+   "id": "m_203388e183005a29",
+   "year": 104,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q15",
+   "url": "https://img.ptsfu.org/m_203388e183005a29.webp"
+  },
+  {
+   "id": "a7d5e2b1bb",
+   "year": 107,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/a7d5e2b1bb.webp"
+  },
+  {
+   "id": "m_9327a982c24b9c31",
+   "year": 100,
+   "school": "交大",
+   "paper": "計算機組織",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_9327a982c24b9c31.webp"
+  },
+  {
+   "id": "m_1f40f62c4809cf38",
+   "year": 104,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/m_1f40f62c4809cf38.webp"
+  },
+  {
+   "id": "m_f7ee91af69138f26",
+   "year": 100,
+   "school": "交大",
+   "paper": "計算機組織",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_f7ee91af69138f26.webp"
+  },
+  {
+   "id": "858fa7097b",
+   "year": 106,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q11",
+   "url": "https://img.ptsfu.org/858fa7097b.webp"
+  },
+  {
+   "id": "m_92e60a4f41f2fd7c",
+   "year": 106,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/m_92e60a4f41f2fd7c.webp"
+  },
+  {
+   "id": "m_ee22df88ef4c380d",
+   "year": 103,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_ee22df88ef4c380d.webp"
+  },
+  {
+   "id": "4f360782d1",
+   "year": 105,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/4f360782d1.webp"
+  },
+  {
+   "id": "m_828578c33d1ef8eb",
+   "year": 107,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/m_828578c33d1ef8eb.webp"
+  },
+  {
+   "id": "m_e8842a4529b6b6f1",
+   "year": 102,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_e8842a4529b6b6f1.webp"
+  },
+  {
+   "id": "m_80c7727f2cfc9bb1",
+   "year": 103,
+   "school": "台大",
+   "paper": "計算機結構與作業系統",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_80c7727f2cfc9bb1.webp"
+  },
+  {
+   "id": "m_e4a29f4decf72fc5",
+   "year": 102,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q14",
+   "url": "https://img.ptsfu.org/m_e4a29f4decf72fc5.webp"
+  },
+  {
+   "id": "13d501df4f",
+   "year": 102,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/13d501df4f.webp"
+  },
+  {
+   "id": "m_163e16fe3a598fda",
+   "year": 100,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q9",
+   "url": "https://img.ptsfu.org/m_163e16fe3a598fda.webp"
+  },
+  {
+   "id": "m_152a17b392740845",
+   "year": 100,
+   "school": "交大",
+   "paper": "計算機組織",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/m_152a17b392740845.webp"
+  },
+  {
+   "id": "m_84557777d2c1129b",
+   "year": 106,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/m_84557777d2c1129b.webp"
+  },
+  {
+   "id": "m_2f64b549f823778d",
+   "year": 106,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q14",
+   "url": "https://img.ptsfu.org/m_2f64b549f823778d.webp"
+  },
+  {
+   "id": "45ed01c14d",
+   "year": 101,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/45ed01c14d.webp"
+  },
+  {
+   "id": "0ebf1c68d0",
+   "year": 106,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/0ebf1c68d0.webp"
+  },
+  {
+   "id": "m_ece7dbdc3f3cba43",
+   "year": 107,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q7",
+   "url": "https://img.ptsfu.org/m_ece7dbdc3f3cba43.webp"
+  },
+  {
+   "id": "m_2ab5e171fc107d2d",
+   "year": 101,
+   "school": "交大",
+   "paper": "計算機組織",
+   "qnum": "II-Q1",
+   "url": "https://img.ptsfu.org/m_2ab5e171fc107d2d.webp"
+  },
+  {
+   "id": "m_137918f0df732c49",
+   "year": 102,
+   "school": "交大",
+   "paper": "計算機系統",
+   "qnum": "Q11",
+   "url": "https://img.ptsfu.org/m_137918f0df732c49.webp"
+  },
+  {
+   "id": "m_83c881b3a45f21c1",
+   "year": 106,
+   "school": "台大",
+   "paper": "計算機系統",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/m_83c881b3a45f21c1.webp"
+  },
+  {
+   "id": "m_3ab4ce9d30b6db5f",
+   "year": 104,
+   "school": "清大",
+   "paper": "計算機系統",
+   "qnum": "Q14",
+   "url": "https://img.ptsfu.org/m_3ab4ce9d30b6db5f.webp"
+  }
+ ]
+}

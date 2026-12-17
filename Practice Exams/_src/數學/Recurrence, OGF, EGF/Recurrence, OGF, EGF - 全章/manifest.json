@@ -1,0 +1,451 @@
+{
+ "group": "數學",
+ "chapter": "Recurrence, OGF, EGF",
+ "topic": "全章",
+ "subject": "離散數學",
+ "unit_key": "6-1 Generating Function",
+ "sections": [
+  {
+   "topic": "Generating Function",
+   "unit_key": "6-1 Generating Function",
+   "ids": [
+    "f92019a577",
+    "7bb93c6e58",
+    "738604bf70",
+    "dm03_59a303cbd73b5b15",
+    "cc42f4ef57",
+    "7063abd7ea",
+    "446839c901"
+   ]
+  },
+  {
+   "topic": "Integer Partitions",
+   "unit_key": "6-3 Integer Partitions",
+   "ids": [
+    "23f62c1cf9",
+    "7bb93c6e58"
+   ]
+  },
+  {
+   "topic": "Characteristic Polynomial (Note: 跟線代的特徵多項式等價)",
+   "unit_key": "7-1 Characteristic Polynomial (Note: 跟線代的特徵多項式等價)",
+   "ids": [
+    "d48b3d084e",
+    "5199870a21",
+    "33c1bdac6f",
+    "dm03_4c6ddfc5f320f84a",
+    "dm03_76c993dc30c81639",
+    "m_36f7712c097bfe3b",
+    "m_3a986c20de958c23",
+    "m_bd819835e3bb7102"
+   ]
+  },
+  {
+   "topic": "Recurrence Relation (Homogeneous, Nonhomogeneous)",
+   "unit_key": "7-1 Recurrence Relation (Homogeneous, Nonhomogeneous)",
+   "ids": [
+    "d48b3d084e",
+    "4f71f00bec",
+    "5199870a21",
+    "351863faeb",
+    "33c1bdac6f",
+    "dm03_4c6ddfc5f320f84a",
+    "dm03_76c993dc30c81639",
+    "m_6c33cea11f7e3c66",
+    "m_6c115ce56d4a0ac9",
+    "m_87a3c15f7798526a",
+    "m_b1f2e0cab00c09fb",
+    "m_36f7712c097bfe3b",
+    "m_b81a786d2dedee4e",
+    "m_3a986c20de958c23",
+    "m_c82df737b0fb7ff7",
+    "m_d4bd96b2166b9b19",
+    "m_7de4e920aab5e5cd",
+    "m_48400dea37fc3003",
+    "39464e78d3",
+    "cc42f4ef57",
+    "4de3b57f90",
+    "59f2b607b5",
+    "dadaa3af54",
+    "10732488a4"
+   ]
+  },
+  {
+   "topic": "Solve Recurrence Using Generating Functions",
+   "unit_key": "7-1 Solve Recurrence Using Generating Functions",
+   "ids": [
+    "dm03_59a303cbd73b5b15",
+    "cc42f4ef57",
+    "446839c901"
+   ]
+  },
+  {
+   "topic": "Solve Recurrence: 轉換法(1) 分解征服法",
+   "unit_key": "7-2 Solve Recurrence: 轉換法(1) 分解征服法",
+   "ids": [
+    "dm03_6453a2968479bb17"
+   ]
+  },
+  {
+   "topic": "Number of Strings with Even 0s, Consecutive 0s",
+   "unit_key": "7-3 Number of Strings with Even 0s, Consecutive 0s",
+   "ids": [
+    "m_2c895b9c3605d925",
+    "m_6c115ce56d4a0ac9",
+    "m_d4bd96b2166b9b19",
+    "m_48400dea37fc3003",
+    "m_c859e9ad5dfc7e2b",
+    "m_bba5063311da968d",
+    "dadaa3af54",
+    "3cee1a7888",
+    "m_b1f8cdaac2a4800e"
+   ]
+  },
+  {
+   "topic": "與矩陣有關的題目",
+   "unit_key": "7-3 與矩陣有關的題目",
+   "ids": [
+    "m_87a3c15f7798526a"
+   ]
+  },
+  {
+   "topic": "Catalan Number",
+   "unit_key": "7-4 Catalan Number",
+   "ids": [
+    "dm03_5e7fbb17220b43d3",
+    "m_79fa42a714668790"
+   ]
+  },
+  {
+   "topic": "Fibonacci Series",
+   "unit_key": "7-4 Fibonacci Series",
+   "ids": [
+    "m_36f7712c097bfe3b",
+    "m_c859e9ad5dfc7e2b",
+    "10732488a4"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "f92019a577",
+   "year": 103,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/f92019a577.webp"
+  },
+  {
+   "id": "7bb93c6e58",
+   "year": 105,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/7bb93c6e58.webp"
+  },
+  {
+   "id": "738604bf70",
+   "year": 107,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q3",
+   "url": "https://img.ptsfu.org/738604bf70.webp"
+  },
+  {
+   "id": "dm03_59a303cbd73b5b15",
+   "year": 105,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/dm03_59a303cbd73b5b15.webp"
+  },
+  {
+   "id": "cc42f4ef57",
+   "year": 106,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/cc42f4ef57.webp"
+  },
+  {
+   "id": "7063abd7ea",
+   "year": 100,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q14",
+   "url": "https://img.ptsfu.org/7063abd7ea.webp"
+  },
+  {
+   "id": "446839c901",
+   "year": 105,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/446839c901.webp"
+  },
+  {
+   "id": "23f62c1cf9",
+   "year": 104,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/23f62c1cf9.webp"
+  },
+  {
+   "id": "d48b3d084e",
+   "year": 100,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/d48b3d084e.webp"
+  },
+  {
+   "id": "5199870a21",
+   "year": 103,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/5199870a21.webp"
+  },
+  {
+   "id": "33c1bdac6f",
+   "year": 107,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/33c1bdac6f.webp"
+  },
+  {
+   "id": "dm03_4c6ddfc5f320f84a",
+   "year": 106,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/dm03_4c6ddfc5f320f84a.webp"
+  },
+  {
+   "id": "dm03_76c993dc30c81639",
+   "year": 102,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q16",
+   "url": "https://img.ptsfu.org/dm03_76c993dc30c81639.webp"
+  },
+  {
+   "id": "m_36f7712c097bfe3b",
+   "year": 106,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/m_36f7712c097bfe3b.webp"
+  },
+  {
+   "id": "m_3a986c20de958c23",
+   "year": 105,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q13",
+   "url": "https://img.ptsfu.org/m_3a986c20de958c23.webp"
+  },
+  {
+   "id": "m_bd819835e3bb7102",
+   "year": 100,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q12(a)",
+   "url": "https://img.ptsfu.org/m_bd819835e3bb7102.webp"
+  },
+  {
+   "id": "4f71f00bec",
+   "year": 101,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/4f71f00bec.webp"
+  },
+  {
+   "id": "351863faeb",
+   "year": 105,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q11",
+   "url": "https://img.ptsfu.org/351863faeb.webp"
+  },
+  {
+   "id": "m_6c33cea11f7e3c66",
+   "year": 105,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_6c33cea11f7e3c66.webp"
+  },
+  {
+   "id": "m_6c115ce56d4a0ac9",
+   "year": 104,
+   "school": "交大",
+   "paper": "離散數學與線性代數",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/m_6c115ce56d4a0ac9.webp"
+  },
+  {
+   "id": "m_87a3c15f7798526a",
+   "year": 103,
+   "school": "交大",
+   "paper": "離散數學與線性代數",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_87a3c15f7798526a.webp"
+  },
+  {
+   "id": "m_b1f2e0cab00c09fb",
+   "year": 103,
+   "school": "交大",
+   "paper": "離散數學與線性代數",
+   "qnum": "Q8",
+   "url": "https://img.ptsfu.org/m_b1f2e0cab00c09fb.webp"
+  },
+  {
+   "id": "m_b81a786d2dedee4e",
+   "year": 107,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/m_b81a786d2dedee4e.webp"
+  },
+  {
+   "id": "m_c82df737b0fb7ff7",
+   "year": 102,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q10",
+   "url": "https://img.ptsfu.org/m_c82df737b0fb7ff7.webp"
+  },
+  {
+   "id": "m_d4bd96b2166b9b19",
+   "year": 102,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/m_d4bd96b2166b9b19.webp"
+  },
+  {
+   "id": "m_7de4e920aab5e5cd",
+   "year": 104,
+   "school": "台大",
+   "paper": "數學",
+   "qnum": "Q6",
+   "url": "https://img.ptsfu.org/m_7de4e920aab5e5cd.webp"
+  },
+  {
+   "id": "m_48400dea37fc3003",
+   "year": 100,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q11(b)",
+   "url": "https://img.ptsfu.org/m_48400dea37fc3003.webp"
+  },
+  {
+   "id": "39464e78d3",
+   "year": 104,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/39464e78d3.webp"
+  },
+  {
+   "id": "4de3b57f90",
+   "year": 100,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q15",
+   "url": "https://img.ptsfu.org/4de3b57f90.webp"
+  },
+  {
+   "id": "59f2b607b5",
+   "year": 103,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q1",
+   "url": "https://img.ptsfu.org/59f2b607b5.webp"
+  },
+  {
+   "id": "dadaa3af54",
+   "year": 101,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q5",
+   "url": "https://img.ptsfu.org/dadaa3af54.webp"
+  },
+  {
+   "id": "10732488a4",
+   "year": 103,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q4",
+   "url": "https://img.ptsfu.org/10732488a4.webp"
+  },
+  {
+   "id": "dm03_6453a2968479bb17",
+   "year": 106,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q2",
+   "url": "https://img.ptsfu.org/dm03_6453a2968479bb17.webp"
+  },
+  {
+   "id": "m_2c895b9c3605d925",
+   "year": 101,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q11",
+   "url": "https://img.ptsfu.org/m_2c895b9c3605d925.webp"
+  },
+  {
+   "id": "m_c859e9ad5dfc7e2b",
+   "year": 100,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q49",
+   "url": "https://img.ptsfu.org/m_c859e9ad5dfc7e2b.webp"
+  },
+  {
+   "id": "m_bba5063311da968d",
+   "year": 100,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q47",
+   "url": "https://img.ptsfu.org/m_bba5063311da968d.webp"
+  },
+  {
+   "id": "3cee1a7888",
+   "year": 106,
+   "school": "清大",
+   "paper": "基礎計算機科學",
+   "qnum": "Q9",
+   "url": "https://img.ptsfu.org/3cee1a7888.webp"
+  },
+  {
+   "id": "m_b1f8cdaac2a4800e",
+   "year": 100,
+   "school": "交大",
+   "paper": "資料結構與演算法",
+   "qnum": "Q48",
+   "url": "https://img.ptsfu.org/m_b1f8cdaac2a4800e.webp"
+  },
+  {
+   "id": "dm03_5e7fbb17220b43d3",
+   "year": 102,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q17",
+   "url": "https://img.ptsfu.org/dm03_5e7fbb17220b43d3.webp"
+  },
+  {
+   "id": "m_79fa42a714668790",
+   "year": 101,
+   "school": "交大",
+   "paper": "數學",
+   "qnum": "Q12",
+   "url": "https://img.ptsfu.org/m_79fa42a714668790.webp"
+  }
+ ]
+}

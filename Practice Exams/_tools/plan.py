@@ -18,6 +18,31 @@ QDIR = ROOT / "_src" / "_q"
 GROUP = {"作業系統": "計系", "計算機組織": "計系", "資料結構": "資演", "演算法": "資演",
          "離散數學": "數學", "線性代數": "數學", "其他": "英文"}
 SCHOOL_ORDER = {"台大": 0, "清大": 1, "交大": 2}
+FULL_CHAPTER_MERGE = {
+    # 數學
+    ("數學", "Recurrence, OGF, EGF"),
+    ("數學", "Inner Product Space"),
+    # 資演
+    ("資演", "NP"),
+    ("資演", "Hash"),
+    ("資演", "Flow"),
+    ("資演", "Sort"),
+    ("資演", "Advanced Tree"),
+    ("資演", "Graph, MST, Shortest Paths"),
+    ("資演", "Basic Data Structures & Linked List"),
+    ("資演", "Trees"),
+    # 計系
+    ("計系", "Pipeline CPU"),
+    ("計系", "Cache"),
+    ("計系", "Synchronization"),
+    ("計系", "Scheduling"),
+    ("計系", "Memory & Virtual Memory"),
+    ("計系", "MIPS ／ RISC-V"),
+    ("計系", "Security"),
+    ("計系", "Storage and I／O"),
+    ("計系", "Mass-Storage & ECC"),
+    ("計系", "Multiprocessors, Parallelism & GPU"),
+}
 
 
 def clean(s):
@@ -102,7 +127,7 @@ def write_manifests(ordered):
     generated = []
     for (group, chapter), topics in chapters.items():
         distinct = {q["id"] for m in topics for q in m["questions"]}
-        if len(distinct) <= 15:
+        if len(distinct) <= 15 or (group, chapter) in FULL_CHAPTER_MERGE:
             generated.append(merged_manifest(group, chapter, "全章", topics))
             continue
 

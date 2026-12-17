@@ -59,37 +59,37 @@
 8-6 Safe State, RAG Algorithm, Banker's Algorithm	Synchronization
 8-7 Deadlock Detection	Synchronization
 8-8 Recovery from Deadlock	Synchronization
-9-1 Address Binding, Logical/Physical Address	Memory
-9-2 Partition, Dynamic Storage-Allocation, Fragmentation	Memory
-9-3 Paging, PTBR vs. TLB, Valid Bit, Shared Page	Memory
-9-4 Page Tables: Hierarchical, Hashed, Inverted	Memory
-9-5 Swapping with Paging	Memory
-9-6 Segmentation, Segment Table	Memory
-10-1 Ideas of Virtual Memory	Virtual Memory
-10-2 Demand Paging, Page Fault, Effective Access Time	Virtual Memory
-10-3 Copy-on-Write when fork()/exec()	Virtual Memory
-10-4 Page Replacement (FCFS, Optimal, LRU, LRU-Approx, LFU, MFU)	Virtual Memory
-10-5 Allocation of Frames	Virtual Memory
-10-6 Thrashing (Solutions: Locality, Working-set, PFF)	Virtual Memory
-10-8 Allocating Kernel Memory (Buddy System, Slab Allocation)	Virtual Memory
-10-9 Prepaging, Page Size Trade-off, TLB Reach	Virtual Memory
-10-10 OS-Examples	Virtual Memory
-11-1 HDD, SSD, DRAM	Mass-Storage
-11-2 HDD Scheduling: FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK	Mass-Storage
-11-3 SSD Policies: I/O Queue, Fairness, Wear Leveling	Mass-Storage
-11-4 Parity Bit, Hamming Code, ECC	Mass-Storage
-11-5 SSD Preprocess: Low-level Formatting, Boot Block, Bad Block	Mass-Storage
-11-6 Swap Partition vs. Swap File (Extended from 9-5 and 10-2)	Mass-Storage
-11-7 SATA, NVMe, SCSI, NAS, Storage-area Network	Mass-Storage
-11-8 RAID 0, RAID 1, RAID 4, RAID 5, RAID 6, RAID 10	Mass-Storage
-12-1 I/O Overview	I/O
-12-2 Port, Bus, Controller, Polling vs. Interrupt, DMA	I/O
-12-3 Block/Character Devices, (Non)Blocking, Async I/O, Vectored I/O	I/O
-12-4 I/O Scheduling, Buffering, Caching, Spooling, Device Reservation	I/O
-12-5 Handling I/O Requests	I/O
-12-7 Performance	I/O
-12-8 Linux Device Model: devfs, sysfs, Device Tree	I/O
-12-9 Bitmap Terminals, Video RAM	I/O
+9-1 Address Binding, Logical/Physical Address	Memory & Virtual Memory
+9-2 Partition, Dynamic Storage-Allocation, Fragmentation	Memory & Virtual Memory
+9-3 Paging, PTBR vs. TLB, Valid Bit, Shared Page	Memory & Virtual Memory
+9-4 Page Tables: Hierarchical, Hashed, Inverted	Memory & Virtual Memory
+9-5 Swapping with Paging	Memory & Virtual Memory
+9-6 Segmentation, Segment Table	Memory & Virtual Memory
+10-1 Ideas of Virtual Memory	Memory & Virtual Memory
+10-2 Demand Paging, Page Fault, Effective Access Time	Memory & Virtual Memory
+10-3 Copy-on-Write when fork()/exec()	Memory & Virtual Memory
+10-4 Page Replacement (FCFS, Optimal, LRU, LRU-Approx, LFU, MFU)	Memory & Virtual Memory
+10-5 Allocation of Frames	Memory & Virtual Memory
+10-6 Thrashing (Solutions: Locality, Working-set, PFF)	Memory & Virtual Memory
+10-8 Allocating Kernel Memory (Buddy System, Slab Allocation)	Memory & Virtual Memory
+10-9 Prepaging, Page Size Trade-off, TLB Reach	Memory & Virtual Memory
+10-10 OS-Examples	Memory & Virtual Memory
+11-1 HDD, SSD, DRAM	Mass-Storage & ECC
+11-2 HDD Scheduling: FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK	Mass-Storage & ECC
+11-3 SSD Policies: I/O Queue, Fairness, Wear Leveling	Mass-Storage & ECC
+11-4 Parity Bit, Hamming Code, ECC	Mass-Storage & ECC
+11-5 SSD Preprocess: Low-level Formatting, Boot Block, Bad Block	Mass-Storage & ECC
+11-6 Swap Partition vs. Swap File (Extended from 9-5 and 10-2)	Mass-Storage & ECC
+11-7 SATA, NVMe, SCSI, NAS, Storage-area Network	Mass-Storage & ECC
+11-8 RAID 0, RAID 1, RAID 4, RAID 5, RAID 6, RAID 10	Mass-Storage & ECC
+12-1 I/O Overview	Storage and I/O
+12-2 Port, Bus, Controller, Polling vs. Interrupt, DMA	Storage and I/O
+12-3 Block/Character Devices, (Non)Blocking, Async I/O, Vectored I/O	Storage and I/O
+12-4 I/O Scheduling, Buffering, Caching, Spooling, Device Reservation	Storage and I/O
+12-5 Handling I/O Requests	Storage and I/O
+12-7 Performance	Storage and I/O
+12-8 Linux Device Model: devfs, sysfs, Device Tree	Storage and I/O
+12-9 Bitmap Terminals, Video RAM	Storage and I/O
 13-1 File	File System
 13-2 File Access Methods	File System
 13-3 Directory	File System
